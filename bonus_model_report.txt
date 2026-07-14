@@ -1,0 +1,13 @@
+Random Forest: Predict Next-Day Trader Profitability (Profit vs Loss)
+Rows used: 1580
+Test accuracy: 0.630
+Baseline (majority class): 0.699
+
+              precision    recall  f1-score   support
+
+           0       0.42      0.63      0.51       119
+           1       0.80      0.63      0.70       276
+
+    accuracy                           0.63       395
+   macro avg       0.61      0.63      0.61       395
+weighted avg       0.69      0.63      0.64       395

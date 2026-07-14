@@ -1,0 +1,2 @@
+Mann-Whitney U (daily PnL, Fear vs Greed): U=440966, p=0.0618
+Mann-Whitney U (win rate, Fear vs Greed): U=248690, p=0.2644
